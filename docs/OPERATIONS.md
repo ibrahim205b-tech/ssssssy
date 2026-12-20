@@ -2,7 +2,7 @@
 
 ## Installation (test APK)
 
-1. Copy `alhajji-expenses-TEST-debug-signed.apk` to the Android device (or download it from the GitHub Actions artifact).
+1. Download `alhajji-expenses-TEST-debug-signed.apk` from the repository's **Releases** page (look for the `v1.0.0-test` pre-release), then copy it to the Android device. You can also download it from the GitHub Actions artifact of a successful run.
 2. Allow installation from the source you used in Android settings.
 3. Open **صرفيات الحجي**. On first launch, enter the administrator name and create a 4–6 digit PIN, confirming it.
 4. Add employees in **الإعدادات ← المستخدمون والصلاحيات**.
